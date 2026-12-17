@@ -11,3 +11,7 @@ Menggunakan CLI untuk operasi berkas dan navigasi.
 - skrip: skrip Bash sederhana
 ## Perintah yang Dipelajari
 pwd, ls, cd, mkdir, touch, cat, cp, mv, find
+ 
+## Catatan Pengerjaan Clone
+Pengerjaan kombinasi dilakukan dari folder clone 
+sebagai simulasi komputer kedua.
